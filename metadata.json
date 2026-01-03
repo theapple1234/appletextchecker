@@ -1,0 +1,5 @@
+{
+  "name": "InkFlow Editor",
+  "description": "A beautiful, minimalist rich-text writer with line numbers and screen capture.",
+  "requestFramePermissions": []
+}
